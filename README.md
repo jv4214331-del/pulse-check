@@ -25,3 +25,7 @@ Los umbrales son ilustrativos: no son instrucciones para controlar equipos ni di
 ## Licencia
 
 [MIT](LICENSE)
+
+## Automatización
+
+`python pulse.py sample.json --fail-on-events` imprime el mismo informe JSON y devuelve código 1 si detecta eventos, 0 si no hay eventos y 2 si los argumentos o datos son inválidos. Sin la opción, un informe válido devuelve 0. Las desviaciones incluyen `baseline` (mediana) y `threshold` (distancia límite en las unidades de la variable, redondeada a seis decimales).
